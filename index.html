@@ -2,24 +2,86 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#15110e">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>جمر | JAMR</title>
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;background:#15110e;color:#fff;font-family:Arial,sans-serif;line-height:1.8}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 6%;background:#15110e}
+body{margin:0;background:#15110e;color:white;font-family:Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 5%;background:#15110e}
 .logo{font-size:30px;font-weight:bold;color:#e9b66d}
-nav a{color:#fff;text-decoration:none;margin:0 8px;font-size:14px}
-.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background:linear-gradient(#0007,#15110e),url('https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=85') center/cover}
-.hero h1{font-size:clamp(42px,9vw,85px);margin:10px 0}
-.hero p{font-size:19px;color:#eee}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;background:linear-gradient(#0008,#000b),url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1600') center/cover}
+.hero h1{font-size:65px;margin:0}
+.hero p{font-size:19px;line-height:1.8}
 .gold{color:#e9b66d}
-.btn{display:inline-block;background:#e9b66d;color:#15110e;padding:14px 32px;border-radius:8px;text-decoration:none;font-weight:bold;margin:12px 0}
-section{padding:65px 6%;text-align:center}
+.btn{display:inline-block;background:#e9b66d;color:#15110e;padding:15px 30px;border-radius:8px;text-decoration:none;font-weight:bold}
+  section{padding:65px 6%;text-align:center}
 h2{font-size:34px;margin:0 0 25px}
-.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;max-width:1100px;margin:auto}
-.card{background:#241d17;border-radius:16px;overflow:hidden;text-align:right;border:1px solid #ffffff15}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:#241d17;border-radius:16px;overflow:hidden}
 .card img{width:100%;height:220px;object-fit:cover}
 .info{padding:20px}
-.info h3{margin:0;font-size:
+.info h3{margin:0;font-size:23px}
+.price{color:#e9b66d;font-size:22px;font-weight:bold}
+footer{background:#0c0907;padding:30px;text-align:center;color:#aaa}
+@media(max-width:600px){
+.hero h1{font-size:48px}
+header{flex-direction:column;gap:15px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">جمر | JAMR</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#menu">المنيو</a>
+<a href="#about">من نحن</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<div>
+<h1>مذاق من <span class="gold">جمر</span></h1>
+<p>نكهة استثنائية وتجربة لا تُنسى</p>
+<a class="btn" href="#menu">اكتشف القائمة</a>
+</div>
+</div>
+<section id="menu">
+<h2 class="gold">قائمة الطعام</h2>
+<div class="menu">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800" alt="برجر">
+<div class="info">
+<h3>برجر جمر</h3>
+<p>لحم مشوي وصوص خاص</p>
+<p class="price">32 ريال</p>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=800" alt="ستيك">
+<div class="info">
+<h3>ستيك مشوي</h3>
+<p>لحم فاخر على الفحم</p>
+<p class="price">89 ريال</p>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800" alt="بطاطس">
+<div class="info">
+<h3>بطاطس جمر</h3>
+<p>بطاطس مقرمشة بتتبيلة خاصة</p>
+<p class="price">15 ريال</p>
+</div>
+</div>
+</div>
+</section>
+<section id="about">
+<h2 class="gold">من نحن</h2>
+<p>في جمر نصنع تجربة تجمع بين جودة المكونات وأصالة المذاق وفن الشواء.</p>
+</section>
+<footer>
+<p>جمر | JAMR © 2026</p>
+<p>Designed by Nexora</p>
+</footer>
+</body>
+</html>
